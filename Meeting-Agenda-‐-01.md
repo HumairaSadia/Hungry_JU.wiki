@@ -1,7 +1,7 @@
 **# Meeting-1 Agenda :**
  
-**## Author :** Humaira Sadia Orin (HSO)
-**### Date : **23-Jun-2026 at 10:00 pm
+##** Author :** Humaira Sadia Orin (HSO)
+### **Date : **23-Jun-2026 at 10:00 pm
 **### Platform :** Google meet (Link is provided on discord meeting Channel)
 
 **## Meeting Chair :** [Humaira Sadia Orin](https://github.com/HumairaSadia) (HSO)
