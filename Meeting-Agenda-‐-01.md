@@ -1,36 +1,54 @@
-**# Meeting-1 Agenda :**
- 
-##** Author :** Humaira Sadia Orin (HSO)
-### **Date : **23-Jun-2026 at 10:00 pm
-**### Platform :** Google meet (Link is provided on discord meeting Channel)
+# 📅 Meeting Agenda 01
 
-**## Meeting Chair :** [Humaira Sadia Orin](https://github.com/HumairaSadia) (HSO)
-**## Meeting Minutes Taker :** Md. Kobir Hossain (MKH)
+<p align="left">
 
-**## Information Updates/Reminders**
- 
-=============================
-*   We all need to complete our assigned SRS.
-*   Everyone should work on user stories. 
-*   Everyone should be able to use discord, Trello properly.
- 
-**## Decisions Needed**
+<a href="https://github.com/HumairaSadia">
+<img src="https://img.shields.io/badge/Author-Humaira%20Sadia%20Orin-blue?style=for-the-badge&logo=github">
+</a>
 
- 
-================
- 
- * Decision about Selecting the programming language for our project.
+<img src="https://img.shields.io/badge/Date-23%20June%202026-success?style=for-the-badge&logo=calendar">
 
- 
-**## General Items**
- 
-=============
- 
+<img src="https://img.shields.io/badge/Time-10%3A00%20PM-orange?style=for-the-badge&logo=clockify">
 
- * Assign three team members for research on different documentation tools for the selected language.
+<a href="https://meet.google.com/">
+<img src="https://img.shields.io/badge/Platform-Google%20Meet-00897B?style=for-the-badge&logo=googlemeet&logoColor=white">
+</a>
 
- * Assign three team members for research on coding standards and selecting generalized coding standards that will be used in the selected language.
+</p>
 
+---
 
+## 👥 Meeting Information
 
-***
+| Item | Details |
+|------|---------|
+| **👤 Author** | [Humaira Sadia Orin](https://github.com/HumairaSadia) `(HSO)` |
+| **🎤 Meeting Chair** | [Humaira Sadia Orin](https://github.com/HumairaSadia) `(HSO)` |
+| **📝 Minutes Taker** | [Md. Kobir Hossain](https://github.com/Kabir21Hossain) `(MKH)` |
+| **📅 Date** | `23 June 2026` |
+| **🕙 Time** | `10:00 PM` |
+| **🎥 Platform** | `Google Meet` *(Link available in the Discord Meeting Channel)* |
+
+---
+
+## 📢 Information Updates & Reminders
+
+- [ ] Complete the assigned **Software Requirements Specification (SRS)**.
+- [ ] Continue working on the assigned **User Stories**.
+- [ ] Ensure everyone is familiar with **Discord** and **Trello**.
+
+---
+
+## 🗳️ Decisions Required
+
+- [ ] Finalize the programming language for the project.
+
+---
+
+## 🎯 General Items
+
+- [ ] Assign **three team members** to research documentation tools for the selected language.
+- [ ] Assign **three team members** to research coding standards and recommend a common coding standard for the project.
+
+---
+
