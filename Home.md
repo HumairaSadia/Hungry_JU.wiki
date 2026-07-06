@@ -99,3 +99,94 @@ The diagram below shows every screen and the paths between them. Colour key: ora
 3. **Order loop (blue):** Home → (Search →) Vendor Menu → Cart → Checkout → Confirmation → Tracking → Rate → back to Home. Order History re-enters Tracking for an active order or offers Reorder for past ones.
 4. **Deliver loop (green):** From Home, the Mode Toggle switches to Available Deliveries → Accept → Active Delivery → PIN confirmed → Earnings → back to the feed. Toggling back returns to Home.
 5. **Shared:** Notifications and Profile are reachable from the persistent top bar on every post-login screen (dashed edges). Profile → Logout → Closing Screen → Login.
+
+
+***
+
+
+# 5. Usage — Mechanics, Rules and Events
+
+## 5.1 What Happens on Login
+
+A successful login:
+
+1. Credentials are validated against the stored bcrypt hash.
+2. A JWT session token is issued and stored.
+3. The user's role and verification status are checked — unverified users are diverted to S05.
+4. The student is routed to Home with their cart, active orders, and unread notifications preloaded.
+5. The login is written to the audit log.
+
+A failed login increments a counter; the 5th consecutive failure locks the form behind a cooldown timer.
+
+**Needed:** validation rules, error/success sounds, lock-countdown UI.
+
+## 5.2 What Makes a "Legal" Checkout
+
+Checkout is permitted only when all of these rules hold, re-validated server-side at the moment Place Order is tapped:
+
+1. The user is authenticated and verified.
+2. The cart is non-empty and every item belongs to one vendor (single-vendor cart rule).
+3. That vendor is currently Open and every item is still marked available.
+4. Every quantity ≥ 1 and within available stock.
+5. Prices are re-read from the database; if any changed, the user must re-confirm a diff screen.
+6. A delivery hall and room/gate are provided.
+
+If any rule fails, no order is created, the cart is preserved, and a specific message explains which rule broke.
+
+On success the order is created atomically (status = Placed), a unique Order ID and 4-digit delivery PIN are generated, the cart is emptied, the vendor is notified, and a countdown timer starts for vendor acceptance.
+
+**Needed:** rule engine on the server, diff-confirmation UI, order-placed fanfare, confetti image/animation.
+
+## 5.3 Order Lifecycle Events
+
+Every order moves through a strict state machine:
+
+**Placed → Accepted → Preparing → Ready → Picked Up → Delivered**
+
+with **Cancelled** reachable only from Placed/Accepted and **Rejected** only from Placed.
+
+Each transition:
+
+- (a) is validated against the allowed-transition table
+- (b) is timestamped and audit-logged
+- (c) triggers a notification to every affected party (student, vendor, rider)
+- (d) updates the tracking stepper in ≤ 5 s
+
+If the vendor neither accepts nor rejects within the configured timeout, the system auto-cancels and apologizes to the student.
+
+**Needed:** transition table, scheduler job, notification ding sound, stepper icons.
+
+## 5.4 Delivery Acceptance Mechanics (the Race)
+
+Available orders are broadcast to all online riders. Accepting performs an atomic first-accept-wins update: exactly one rider's request succeeds; all others receive "Just taken." The winner is bound to the order (one active delivery per rider), the customer sees the rider's card appear in tracking, and the order vanishes from every other feed.
+
+A rider may Release an accepted order in an emergency — it returns to the pool and the rider's reliability score drops.
+
+**Needed:** conditional database update, louder new-order ding, shake animation for lost races.
+
+## 5.5 Delivery Completion & Payment (MVP: COD-Direct)
+
+On arrival the rider taps "I've Arrived" (customer gets the warm arrival chime), collects cash for the full total (food price + delivery fee), and enters the customer's 4-digit PIN. A correct PIN — and only a correct PIN — marks the order Delivered, credits the delivery fee to the rider's earnings, and prompts both parties to rate.
+
+The rider settles the food price with the vendor on returning to Bot Tola. Because completion requires the customer's PIN, a rider can never mark an undelivered order as delivered.
+
+**Needed:** PIN generator/validator, earnings counter animation, completion fanfare.
+
+## 5.6 Cancellation Mechanics
+
+Cancel is offered only while the order is Placed or Accepted. The user confirms a policy dialog; the server re-checks eligibility at that instant (the vendor may have just started Preparing).
+
+On success the order becomes Cancelled (terminal), the vendor and any assigned rider are notified, the rider returns to the available pool, and the order files into history in red.
+
+Repeated unexplained cancellations (e.g., 3) temporarily block new orders — protecting vendors from wasted food.
+
+**Needed:** eligibility check, confirmation dialog, red cancelled state, alert bloop.
+
+## 5.7 Rating Mechanics
+
+After Delivered, the student rates the vendor and the rider once each (1–5 stars + optional comment). Ratings recalculate the displayed averages on vendor cards and rider profiles and are moderated by the admin against abuse.
+
+**Needed:** star icons (filled/empty), one-time-per-order rule, gentle submit pop.
+
+***
+
