@@ -107,12 +107,16 @@ The diagram below shows every screen and the paths between them. Colour key: ora
 
 Each key screen below is mapped to the user story it implements (HJU IDs from the project backlog), so one Figma frame can be produced per story. The Figma connector was not available in this session; each specification below is written at a fidelity that can be transferred to a Figma frame directly (layout regions, states, and interactions are enumerated).
 
-## S03 — Login
+## S03 — Login & SignUp
 
 - **Layout:** centered logo, one smart input ("Email or phone"), password field with show/hide eye icon, orange Log In button full-width, links "Forgot Password?" and "New here? Sign Up."
 - **Visual changes:** input border turns red with inline message on invalid credentials; button shows a spinner while authenticating; after 5 failures, the button disables with a countdown chip ("Try again in 0:59").
 - **Sounds:** soft click on button press; muted error thud on failed login; short success pop as Home slides in.
 
+
+<p align='center'>
+<img width="600" height="500" alt="WhatsApp Image 2026-07-06 at 8 03 32 PM" src="https://github.com/user-attachments/assets/78c2d2ec-fd9b-48d6-bb6d-18289e0cedc7" />
+</p>
 ## S04–S05 — Register & Verify
 
 - **Layout:** single scrolling form — Full Name, Email/Phone tabs, Password with live strength meter (red→amber→green bar), Confirm Password, Terms checkbox. Verify screen shows a 6-box OTP input or "Check your email" illustration with a Resend link and 60-second countdown.
