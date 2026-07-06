@@ -125,6 +125,11 @@ Each key screen below is mapped to the user story it implements (HJU IDs from th
 - **Visual changes:** if an order is active, a sticky banner at top shows its live status and pulses gently on each status change; closed vendors are desaturated with a grey "Closed" pill; pull-to-refresh spinner.
 - **Sounds:** notification ding when the active-order banner updates; soft pop when toggling a filter chip.
 
+<p align='center'>
+<img width="600" height="500" alt="2 Order dashboard" src="https://github.com/user-attachments/assets/76271f09-4bc7-4531-b7d3-0a35542db432" />
+</p>
+
+
 ## S08 — Search & Filter Results
 
 - **Layout:** search bar stays focused at top; results list updates live (debounced) mixing item cards and vendor cards; a filter drawer slides up with category checkboxes, a dual-handle price slider, "Available now" toggle, and sort radio buttons.
