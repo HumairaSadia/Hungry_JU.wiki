@@ -103,6 +103,81 @@ The diagram below shows every screen and the paths between them. Colour key: ora
 
 ***
 
+# 4. User Interface — Screen Details, Visual Changes & Sounds
+
+Each key screen below is mapped to the user story it implements (HJU IDs from the project backlog), so one Figma frame can be produced per story. The Figma connector was not available in this session; each specification below is written at a fidelity that can be transferred to a Figma frame directly (layout regions, states, and interactions are enumerated).
+
+## S03 — Login
+
+- **Layout:** centered logo, one smart input ("Email or phone"), password field with show/hide eye icon, orange Log In button full-width, links "Forgot Password?" and "New here? Sign Up."
+- **Visual changes:** input border turns red with inline message on invalid credentials; button shows a spinner while authenticating; after 5 failures, the button disables with a countdown chip ("Try again in 0:59").
+- **Sounds:** soft click on button press; muted error thud on failed login; short success pop as Home slides in.
+
+## S04–S05 — Register & Verify
+
+- **Layout:** single scrolling form — Full Name, Email/Phone tabs, Password with live strength meter (red→amber→green bar), Confirm Password, Terms checkbox. Verify screen shows a 6-box OTP input or "Check your email" illustration with a Resend link and 60-second countdown.
+- **Visual changes:** strength meter animates as the user types; each satisfied password rule gets a green check in a checklist; OTP boxes fill and auto-advance; on success a full-screen green check animation plays before redirecting to Login.
+- **Sounds:** subtle tick when each password rule is satisfied; celebratory two-note chime on successful verification; error thud for a wrong OTP.
+
+## S07 — Home / Order Dashboard
+
+- **Layout:** top bar (logo, notification bell with badge, profile avatar); prominent search bar; horizontally scrolling filter chips (All ▸ Snacks ▸ Meals ▸ Drinks ▸ Available now); vendor cards in a 2-column grid — photo, name, ★rating, Open/Closed pill; floating cart button with item-count badge; bottom Mode Toggle pill ("Order ⇄ Deliver").
+- **Visual changes:** if an order is active, a sticky banner at top shows its live status and pulses gently on each status change; closed vendors are desaturated with a grey "Closed" pill; pull-to-refresh spinner.
+- **Sounds:** notification ding when the active-order banner updates; soft pop when toggling a filter chip.
+
+## S08 — Search & Filter Results
+
+- **Layout:** search bar stays focused at top; results list updates live (debounced) mixing item cards and vendor cards; a filter drawer slides up with category checkboxes, a dual-handle price slider, "Available now" toggle, and sort radio buttons.
+- **Visual changes:** matched substrings highlighted in orange ("Khichuri"); skeleton shimmer rows while querying; friendly empty-state illustration + "No food items found matching your search"; invalid ranges (min > max) shake the slider and show an inline message.
+- **Sounds:** none while typing (silence keeps search calm); soft pop on Apply Filters.
+
+## S09 — Vendor Menu
+
+- **Layout:** hero header with vendor photo, name, ★rating, open hours; sticky category tabs; item rows — thumbnail, name, description, price in ৳, orange + Add button.
+- **Visual changes:** sold-out items greyed with "Sold out" ribbon and disabled Add; when the vendor is closed a translucent banner covers the header and all Add buttons disable; tapping + Add flies a small thumbnail into the cart icon, whose badge increments with a bounce.
+- **Sounds:** signature "plop" on add-to-cart (the app's most-heard sound — keep it pleasant); error thud if a sold-out item is force-tapped.
+
+## S10–S11 — Cart & Checkout
+
+- **Layout:** Cart lists line items with − / qty / + steppers and a swipe-to-remove action; sticky totals card (Subtotal, Delivery fee, Total) and Checkout button. Checkout adds Hall dropdown + Room field, optional note, payment section (COD pre-selected, "Online payment coming soon" disabled row), and Place Order.
+- **Visual changes:** totals animate (count up/down) on every change; adding an item from a second vendor pops a modal — "Your cart has items from Mamun's Stall. Clear it to order from here?"; Place Order button shows a spinner then transitions to S12.
+- **Sounds:** tick on quantity change; modal alert bloop for the clear-cart prompt; order-placed fanfare (bright, 0.6 s) on success.
+
+## S12 — Order Confirmation
+
+- **Layout:** full-screen success — animated green check, Order ID, and a large 4-digit Delivery PIN in a dashed box captioned "Show this PIN to your delivery partner"; buttons Track Order and Back to Home.
+- **Visual changes:** confetti burst plays once; PIN card has a copy icon that flashes "Copied!".
+- **Sounds:** the fanfare carries over from checkout; no further sounds.
+
+<p align='center'>
+<img  width="600" height="500" alt="WhatsApp Image 2026-07-06 at 20 03 59" src="https://github.com/user-attachments/assets/97ffff2a-da0b-4f2b-912d-7ad88340619c" />
+</p>
+
+
+## S13 — Live Order Tracking
+
+- **Layout:** vertical status stepper — Placed → Accepted → Preparing → Ready → Picked Up → Delivered — with timestamps; rider card (name, photo, ★rating) appears once assigned; Cancel Order button visible only in Placed/Accepted; delivery PIN reminder at bottom.
+- **Visual changes:** current step pulses orange, completed steps turn green with checks; on each transition the new step animates in and the phone vibrates once (with the notification ding); Cancel opens a confirmation dialog stating the policy, and if the order becomes ineligible mid-dialog an amber toast explains why; a cancelled order collapses the stepper into a red "Cancelled" state.
+- **Sounds:** notification ding per status change; distinct warmer chime + long vibration for Rider Arrived; error thud if cancellation is rejected.
+
+## S17 — Available Deliveries
+
+- **Layout:** availability switch ("You are online") at top; live-refreshing cards — vendor name & Bot Tola spot, drop-off hall, item count, bold green earning ৳25, and an Accept button.
+- **Visual changes:** new orders slide in from the top with a green flash; tapping Accept shows a 1-s lock spinner; if another rider won the race, the card shakes, greys out with "Just taken," and disappears; on success the whole screen transitions to S18.
+- **Sounds:** attention "new order" ding (slightly louder — riders may have the phone pocketed); success pop on winning an accept; muted thud on losing one.
+
+## S18 — Active Delivery
+
+- **Layout:** map-free, checklist-style stepper: Heading to vendor → Picked up → At customer's hall; big context button changes label per stage ("Mark Picked Up" → "I've Arrived" → "Enter Customer PIN"); customer card with hall/room and note; earnings reminder.
+- **Visual changes:** PIN entry uses 4 large boxes; a correct PIN triggers a full-screen green check + earnings counter animating up; a wrong PIN shakes the boxes red (3 attempts, then contact-admin card).
+- **Sounds:** click per stage advance; completion fanfare with the earnings animation; error thud on wrong PIN.
+
+## S22 — Logout / Closing Screen
+
+- **Layout:** the app's closing credits — a warm full-screen card: logo, "Thanks for using Hungry_JU 🍛 — see you at lunch!", order-count fun stat ("You've ordered 12 meals this month"), fading to the Login screen after 2.5 s or on tap.
+- **Visual changes:** gentle fade-out of the dashboard behind the card.
+- **Sounds:** soft descending two-note "goodbye" tone.
+
 
 # 5. Usage — Mechanics, Rules and Events
 
