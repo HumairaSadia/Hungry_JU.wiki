@@ -15,6 +15,39 @@ Batch 51, Department of Computer Science & Engineering, Jahangirnagar University
 5. Kashfia Tabassum Surovi(KTS)-392
 6. Humaira Sadia Orin(HSO)-393
 
+# 2. Overview of the Project
+
+## The Story
+
+Students at Jahangirnagar University depend on the Bot Tola food vendors because hall canteen food is poor — but reaching Bot Tola means lost time, long peak-hour queues, and real hardship when a student is sick or the weather is bad.
+
+Hungry_JU turns the campus itself into the solution: a student opens the app, browses every Bot Tola vendor in one place, orders Khichuri to their hall room, and another student — earning money between classes in Deliver Mode — picks it up and brings it over. Food arrives, the customer reads out a confirmation PIN, and both sides rate each other.
+
+It is a food-delivery marketplace built by students, delivered by students, for students.
+
+## Target Platform
+
+Mobile-first responsive web application (works in Chrome/Firefox on Android and iOS phones, and on desktop). Designed at a 360–480 px baseline because nearly all orders happen from phones between classes. A native Android app is planned as a later phase on the same API.
+
+## Visual Style
+
+Clean, appetizing, card-based "food-app" aesthetic:
+
+- **Palette:** warm appetite-orange primary (#F26B1D), fresh green accent (#2E9E5B) for success/availability, charcoal text (#212121) on off-white (#FAFAF7); JU-inspired deep green in headers.
+- **Shapes & type:** rounded 12 px cards, soft shadows, large tap targets; friendly geometric sans-serif (e.g., Poppins/Inter) with Bangla-capable fallback (Noto Sans Bengali).
+- **Imagery:** real food photos on vendor cards; flat, warm-toned illustrations for empty states and onboarding; status icons in a single consistent line-icon set.
+
+## Audio Style
+
+Minimal, functional UI audio — no background music.
+
+- Short, soft "pop/click" feedback for taps and add-to-cart
+- A bright two-note chime for order placed and delivery completed
+- A gentle "ding" for notifications
+- A low muted "thud" for errors
+
+All sounds under 0.5 s, mutable in Settings, and never blocking (visual feedback always accompanies audio).
+
 
 # 3. Project Flow — Screens and Navigation
 
