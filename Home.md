@@ -111,12 +111,7 @@ Each key screen below is mapped to the user story it implements (HJU IDs from th
 
 - **Layout:** centered logo, one smart input ("Email or phone"), password field with show/hide eye icon, orange Log In button full-width, links "Forgot Password?" and "New here? Sign Up."
 - **Visual changes:** input border turns red with inline message on invalid credentials; button shows a spinner while authenticating; after 5 failures, the button disables with a countdown chip ("Try again in 0:59").
-- **Sound
-s:** soft click on button press; muted error thud on failed login; short success pop as Home slides in.
-
-<p align= 'center'>
-<img width="600" height="500" alt="se_pic3" src="https://github.com/user-attachments/assets/cc5ea2d4-6055-4c77-bec0-fe1a7bfac019" />
-</p>
+- **Sounds:** soft click on button press; muted error thud on failed login; short success pop as Home slides in.
 
 ## S04–S05 — Register & Verify
 
@@ -147,15 +142,15 @@ s:** soft click on button press; muted error thud on failed login; short success
 - **Visual changes:** sold-out items greyed with "Sold out" ribbon and disabled Add; when the vendor is closed a translucent banner covers the header and all Add buttons disable; tapping + Add flies a small thumbnail into the cart icon, whose badge increments with a bounce.
 - **Sounds:** signature "plop" on add-to-cart (the app's most-heard sound — keep it pleasant); error thud if a sold-out item is force-tapped.
 
-<p align='center'>
-<img width="600" height="500" alt="se_pic2" src="https://github.com/user-attachments/assets/4c5a6b49-53b9-4541-9768-880d0f2ca35e" />
-</P>
-
 ## S10–S11 — Cart & Checkout
 
 - **Layout:** Cart lists line items with − / qty / + steppers and a swipe-to-remove action; sticky totals card (Subtotal, Delivery fee, Total) and Checkout button. Checkout adds Hall dropdown + Room field, optional note, payment section (COD pre-selected, "Online payment coming soon" disabled row), and Place Order.
 - **Visual changes:** totals animate (count up/down) on every change; adding an item from a second vendor pops a modal — "Your cart has items from Mamun's Stall. Clear it to order from here?"; Place Order button shows a spinner then transitions to S12.
 - **Sounds:** tick on quantity change; modal alert bloop for the clear-cart prompt; order-placed fanfare (bright, 0.6 s) on success.
+
+<p align='center'>
+<img width="600" height="500" alt="wiki_2" src="https://github.com/user-attachments/assets/c51bf4c2-51cb-426e-acac-a06781eb1b7c" />
+</p>
 
 ## S12 — Order Confirmation
 
@@ -173,6 +168,9 @@ s:** soft click on button press; muted error thud on failed login; short success
 - **Layout:** vertical status stepper — Placed → Accepted → Preparing → Ready → Picked Up → Delivered — with timestamps; rider card (name, photo, ★rating) appears once assigned; Cancel Order button visible only in Placed/Accepted; delivery PIN reminder at bottom.
 - **Visual changes:** current step pulses orange, completed steps turn green with checks; on each transition the new step animates in and the phone vibrates once (with the notification ding); Cancel opens a confirmation dialog stating the policy, and if the order becomes ineligible mid-dialog an amber toast explains why; a cancelled order collapses the stepper into a red "Cancelled" state.
 - **Sounds:** notification ding per status change; distinct warmer chime + long vibration for Rider Arrived; error thud if cancellation is rejected.
+<p align='center'>
+<img width="600" height="500" alt="wiki_1" src="https://github.com/user-attachments/assets/08d58e3e-f9ad-4a40-a097-45b898e14245" />
+</p>
 
 ## S17 — Available Deliveries
 
@@ -278,4 +276,25 @@ After Delivered, the student rates the vendor and the rider once each (1–5 sta
 **Needed:** star icons (filled/empty), one-time-per-order rule, gentle submit pop.
 
 ***
+
+# 6. Assets
+
+## Image / Visual Assets
+
+| Asset | Where Used | Notes |
+|---|---|---|
+| Hungry_JU logo (full + icon-only mark) | Splash, top bar, closing screen, favicon | SVG; light & dark variants |
+| Onboarding illustrations ×3 (browse / deliver-to-hall / earn) | S02 | Flat, warm-toned campus scenes |
+| Default vendor cover photo & food-item placeholder | Vendor cards, menu rows | Used when a vendor uploads no photo |
+| Avatar placeholder set (student / rider / vendor) | Profiles, rider card in tracking | Neutral, non-gendered default |
+| Line-icon set: search, filter, cart, bell, star (filled/empty), location pin, clock, wallet/taka, bike/walk courier, eye show-hide, check, close | Global | One consistent stroke weight |
+| Order-status icons ×6 (placed, accepted, preparing, ready, picked-up, delivered) | Tracking stepper, notifications | Also a red "cancelled" variant |
+| Empty-state illustrations ×5: empty cart, no search results, no notifications, no available deliveries, no order history | S08, S10, S17, S15, S20 | Friendly, encourage the next action |
+| Success assets: animated green check (Lottie/GIF), confetti burst | Verify, Confirmation, delivery completion | |
+| Error/offline illustration | Network failures, 404 | Sad rickshaw or spilled plate motif |
+| "Open/Closed" pills and "Sold out" ribbon graphics | Vendor cards, menu items | Can be pure CSS; listed for design parity |
+| 4-digit PIN card background (dashed border style) | S12, S18 | |
+| Category chip icons (snacks, meals, drinks, dessert) | Home filter chips | |
+| Closing-screen background card | S22 | Warm gradient with subtle food doodles |
+
 
