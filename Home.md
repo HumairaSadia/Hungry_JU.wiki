@@ -111,7 +111,12 @@ Each key screen below is mapped to the user story it implements (HJU IDs from th
 
 - **Layout:** centered logo, one smart input ("Email or phone"), password field with show/hide eye icon, orange Log In button full-width, links "Forgot Password?" and "New here? Sign Up."
 - **Visual changes:** input border turns red with inline message on invalid credentials; button shows a spinner while authenticating; after 5 failures, the button disables with a countdown chip ("Try again in 0:59").
-- **Sounds:** soft click on button press; muted error thud on failed login; short success pop as Home slides in.
+- **Sound
+s:** soft click on button press; muted error thud on failed login; short success pop as Home slides in.
+
+<p align= 'center'>
+<img width="600" height="500" alt="se_pic3" src="https://github.com/user-attachments/assets/cc5ea2d4-6055-4c77-bec0-fe1a7bfac019" />
+</p>
 
 ## S04–S05 — Register & Verify
 
@@ -141,6 +146,10 @@ Each key screen below is mapped to the user story it implements (HJU IDs from th
 - **Layout:** hero header with vendor photo, name, ★rating, open hours; sticky category tabs; item rows — thumbnail, name, description, price in ৳, orange + Add button.
 - **Visual changes:** sold-out items greyed with "Sold out" ribbon and disabled Add; when the vendor is closed a translucent banner covers the header and all Add buttons disable; tapping + Add flies a small thumbnail into the cart icon, whose badge increments with a bounce.
 - **Sounds:** signature "plop" on add-to-cart (the app's most-heard sound — keep it pleasant); error thud if a sold-out item is force-tapped.
+
+<p align='center'>
+<img width="600" height="500" alt="se_pic2" src="https://github.com/user-attachments/assets/4c5a6b49-53b9-4541-9768-880d0f2ca35e" />
+</P>
 
 ## S10–S11 — Cart & Checkout
 
