@@ -177,12 +177,18 @@ Each key screen below is mapped to the user story it implements (HJU IDs from th
 - **Layout:** availability switch ("You are online") at top; live-refreshing cards — vendor name & Bot Tola spot, drop-off hall, item count, bold green earning ৳25, and an Accept button.
 - **Visual changes:** new orders slide in from the top with a green flash; tapping Accept shows a 1-s lock spinner; if another rider won the race, the card shakes, greys out with "Just taken," and disappears; on success the whole screen transitions to S18.
 - **Sounds:** attention "new order" ding (slightly louder — riders may have the phone pocketed); success pop on winning an accept; muted thud on losing one.
+<p align='center'>
+<img width="600" height="500" alt="Available Orders" src="https://github.com/user-attachments/assets/2e72a428-eae8-4ae1-adb9-8e9b004933f7" />
+</p>
 
 ## S18 — Active Delivery
 
 - **Layout:** map-free, checklist-style stepper: Heading to vendor → Picked up → At customer's hall; big context button changes label per stage ("Mark Picked Up" → "I've Arrived" → "Enter Customer PIN"); customer card with hall/room and note; earnings reminder.
 - **Visual changes:** PIN entry uses 4 large boxes; a correct PIN triggers a full-screen green check + earnings counter animating up; a wrong PIN shakes the boxes red (3 attempts, then contact-admin card).
 - **Sounds:** click per stage advance; completion fanfare with the earnings animation; error thud on wrong PIN.
+<p align='center'>
+<img width="600" height="500" alt="Active Delivery" src="https://github.com/user-attachments/assets/1f115b11-7659-45fe-bd5a-5ed5b0333c4d" />
+</p>
 
 ## S22 — Logout / Closing Screen
 
