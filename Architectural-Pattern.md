@@ -249,12 +249,4 @@ Placing this atomic `findOneAndUpdate` inside the **service** (not the controlle
 
 ---
 
-## 9. Related Wiki Pages
-
-- `Database-Design` — ERD and schema details (SRS §7)
-- `API-Reference` — endpoint list per module
-- `Business-Rules` — MoSCoW rules (BR-06, BR-11, etc.)
-
----
-
 *Maintained by the Hungry_JU Project Team, Jahangirnagar University.*
