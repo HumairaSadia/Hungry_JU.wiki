@@ -22,21 +22,11 @@ The Data Flow Diagram (DFD) illustrates how data moves through the **Hungry_JU C
 
 The Level 1 DFD decomposes the main system into its primary functional processes and shows how data flows between users, administrators, delivery personnel, data stores, and system components.
 
-## Figure 1
-
-![DFD Level 1 - Figure 1](https://drive.google.com/uc?export=view&id=1F246xmUSucm3tC_jwhDy53A9QclH2kl0)
+<p align="center">
+<img width="900" height="1050" alt="DFD Level - 1 Diagram" src="https://github.com/user-attachments/assets/48e59a8e-d86e-4c22-b55d-98f4340c86d8" />
+</p>
 
 **Editable Diagram:**  
-https://app.diagrams.net/#G1-ORJPjpKqqBr_ifWiZT-FIDsDghnJMo2#%7B%22pageId%22%3A%22xhKuF-dmiuCtI_2V1wcs%22%7D
-
+https://lucid.app/lucidchart/d5b9b8bf-499b-4531-89d4-fae57d85db22/edit?viewport_loc=-144%2C16%2C1663%2C764%2Cpg0&invitationId=inv_07d1add3-51b0-4714-aa2f-25c7ecf9cff6
 ---
 
-## Figure 2
-
-![DFD Level 1 - Figure 2](YOUR_SECOND_IMAGE_LINK)
-
-**Editable Diagram:**  
-YOUR_SECOND_DIAGRAM_LINK
-# DFD Level 2
-
-> **Add your DFD Level 2 image(s) here.**
