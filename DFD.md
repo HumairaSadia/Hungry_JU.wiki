@@ -8,7 +8,14 @@ The Data Flow Diagram (DFD) illustrates how data moves through the **Hungry_JU C
 
 # DFD Level 0 (Context Diagram)
 
-> **Add your DFD Level 0 image here.**
+> 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/92428bef-8147-4103-b98b-c04058fc1ed0"
+       width="800"
+       alt="DFD Level 0 - Context Diagram">
+</p>
+
 
 ---
 # DFD Level 1
