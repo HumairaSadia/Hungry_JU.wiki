@@ -144,18 +144,18 @@ The team therefore needs to focus on:
 
 ## 8. Action Items
 
-| Action Item                                        | Responsible Team | Priority |
-| -------------------------------------------------- | ---------------- | -------- |
-| Complete remaining User Registration functionality | Development Team | High     |
-| Complete Store Registration functionality          | Development Team | High     |
-| Complete Food Filtering functionality              | Development Team | High     |
-| Complete Order Tracking functionality              | Development Team | High     |
-| Complete Add to Cart functionality                 | Development Team | High     |
-| Complete Cancel Order functionality                | Development Team | High     |
-| Add and improve Jest unit tests                    | Development Team | High     |
-| Maintain JSDoc documentation                       | Development Team | Medium   |
-| Continue following coding standards                | All Team Members | High     |
-| Maintain and improve CI/CD pipeline                | Development Team | Medium   |
+| Action Item                                        | Responsible Member | Priority |
+| -------------------------------------------------- | ------------------ | -------- |
+| Complete remaining User Registration functionality | MSH                | High     |
+| Complete Store Registration functionality          | HSO| High     |
+| Complete Food Filtering functionality              | MKH | High     |
+| Complete Order Tracking functionality              | KTS | High     |
+| Complete Add to Cart functionality                 | FF | High     |
+| Complete Cancel Order functionality                | SAA | High     |
+| Add and improve Jest unit tests                    | HSO,FF | High     |
+| Maintain JSDoc documentation                       | MKH | Medium   |
+| Continue following coding standards                | SAA,KTS | High     |
+| Maintain and improve CI/CD pipeline                | MSH,MKH | Medium   |
 
 ---
 
