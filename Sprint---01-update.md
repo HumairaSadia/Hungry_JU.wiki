@@ -19,7 +19,7 @@ All individual module implementations have been completed on schedule by team me
 | # | Sprint 1 Backlog Item | Assignee | Development Status | Merge / Integration Status |
 |:---:|---|---|:---:|:---:|
 | 1 | User Registration | Md Shihab Hossain | **Completed** | Pending Merge (Conflicts) |
-| 2 | Store Registration | Humaira Sadia Orin | **Completed** | Pending Merge |
+| 2 | Store Registration | Humaira Sadia Orin | **Completed** | Merged |
 | 3 | Filter Food | Md Kobir Hossain | **Completed** | Merged |
 | 4 | Order Tracking | Kashfia Tabassum Surovi | **Completed** | Pending Merge (Conflicts) |
 | 5 | Add to Cart | Farhan Fuad | **Completed** | Merged |
